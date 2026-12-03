@@ -1,0 +1,3 @@
+# Brilliant Public School Management Software
+# Built purely on the Python 3.10+ Standard Library (sqlite3, http.server, hashlib, hmac, zipfile).
+# Zero external third-party packages are required!
