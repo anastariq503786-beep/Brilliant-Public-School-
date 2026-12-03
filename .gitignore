@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime data, secrets, backups & uploads
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/.secret_key
+backups/*.db
+uploads/*
+!uploads/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
